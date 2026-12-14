@@ -24,7 +24,9 @@
 
 <div align="center">
 <br/>
-<a href="https://stevenman27.github.io/StevenMan27/#player"><img width="100%" src="./music-player.svg" alt="Play Shape Of My Heart - Backstreet Boys" /></a>
+<a href="https://stevenman27.github.io/StevenMan27/#player"><img width="100%" src="./music-player-december.svg" alt="Play December - Neck Deep" /></a>
+<!-- Lagu sebelumnya tetap disimpan di repo (ganti src di atas ke ./music-player.svg jika ingin kembali ke Shape of My Heart): -->
+<!-- <a href="https://stevenman27.github.io/StevenMan27/#player"><img width="100%" src="./music-player.svg" alt="Play Shape Of My Heart - Backstreet Boys" /></a> -->
 </div>
 
 <div align="center">

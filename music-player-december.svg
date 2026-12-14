@@ -1,0 +1,342 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-label="Spotify Desktop Player &amp; Synced Lyrics - December by Neck Deep">
+  <defs>
+    <style>
+      .top-title { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 700; font-size: 11.5px; fill: #f8e5df; }
+      .song-title { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 800; font-size: 18px; fill: #ffffff; }
+      .song-artist { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 500; font-size: 12.5px; fill: #d4a296; }
+      .time-txt { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.5px; font-weight: 600; fill: #d4a296; }
+      .device-txt { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 1px; fill: #1DB954; }
+      .lyric-header { font-family: 'Fira Code', ui-monospace, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 2px; fill: #f0b8a8; }
+      .lyric-line { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 800; font-size: 17px; }
+      .cov-band { font-family: 'Arial Black', 'Impact', sans-serif; font-weight: 900; font-size: 27px; letter-spacing: 1.5px; fill: #dc2626; stroke: #09090b; stroke-width: 2.2; paint-order: stroke; }
+      .cov-sub { font-family: 'Arial Black', 'Segoe UI', sans-serif; font-weight: 900; font-size: 10.5px; letter-spacing: 1.4px; fill: #fef08a; }
+    </style>
+
+    <!-- Warm Maroon / Crimson-Gold Theme matched to "Life's Not Out to Get You" cover -->
+    <linearGradient id="leftBgDec" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4d1b15"/>
+      <stop offset="52%" stop-color="#2c100d"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+
+    <linearGradient id="lyricsBgDec" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#612118"/>
+      <stop offset="100%" stop-color="#3c140f"/>
+    </linearGradient>
+
+    <linearGradient id="lyricsFadeTopDec" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#612118" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#612118" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lyricsFadeBotDec" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3c140f" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#3c140f" stop-opacity="1"/>
+    </linearGradient>
+
+    <!-- Album Cover Gradients (Life's Not Out to Get You: Golden Yellow, Fiery Red, Deep Blue, Ink Black) -->
+    <radialGradient id="lnotgySky" cx="50%" cy="44%" r="65%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="58%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </radialGradient>
+    <linearGradient id="lnotgyFlame" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#b91c1c"/>
+      <stop offset="55%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="lnotgyHill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+
+    <linearGradient id="rgbDesktopDec" gradientUnits="userSpaceOnUse" x1="12" y1="260" x2="888" y2="260">
+      <stop offset="0%" stop-color="#FFAA00">
+        <animate attributeName="stop-color" values="#FFAA00;#FF0055;#EF4444;#1DB954;#00E5FF;#FACC15;#FFAA00" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="33%" stop-color="#FF0055">
+        <animate attributeName="stop-color" values="#FF0055;#EF4444;#1DB954;#00E5FF;#FACC15;#FFAA00;#FF0055" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="66%" stop-color="#00E5FF">
+        <animate attributeName="stop-color" values="#00E5FF;#FACC15;#FFAA00;#FF0055;#EF4444;#1DB954;#00E5FF" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#FACC15">
+        <animate attributeName="stop-color" values="#FACC15;#FFAA00;#FF0055;#EF4444;#1DB954;#00E5FF;#FACC15" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <animateTransform attributeName="gradientTransform" type="rotate" from="0 450 260" to="360 450 260" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <filter id="neonOuterDec" x="-10%" y="-15%" width="120%" height="130%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="neonInnerDec" x="-10%" y="-15%" width="120%" height="130%">
+      <feGaussianBlur stdDeviation="1.8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="coverShadowDec" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000000" flood-opacity="0.58"/>
+    </filter>
+
+    <clipPath id="coverClipDec"><rect x="44" y="54" width="236" height="236" rx="10"/></clipPath>
+    <clipPath id="lyricsClipDec"><rect x="342" y="58" width="530" height="430" rx="12"/></clipPath>
+    <clipPath id="digitClipElDec"><rect x="30" y="370" width="38" height="15"/></clipPath>
+    <clipPath id="digitClipRemDec"><rect x="252" y="370" width="46" height="15"/></clipPath>
+  </defs>
+
+  <rect x="12" y="12" width="876" height="496" rx="20" fill="none" stroke="url(#rgbDesktopDec)" stroke-width="5" opacity="0.32" filter="url(#neonOuterDec)"/>
+  <rect x="12" y="12" width="876" height="496" rx="20" fill="none" stroke="url(#rgbDesktopDec)" stroke-width="2.2" opacity="0.55" filter="url(#neonInnerDec)"/>
+
+  <rect x="12" y="12" width="876" height="496" rx="20" fill="#0d1117"/>
+
+  <!-- LEFT PANEL -->
+  <rect x="20" y="20" width="286" height="480" rx="16" fill="url(#leftBgDec)"/>
+
+  <path d="M38 38 L43 43 L48 38" fill="none" stroke="#f8e5df" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="163" y="43" text-anchor="middle" class="top-title">Neck Deep — December</text>
+  <circle cx="276" cy="40" r="1.4" fill="#f8e5df"/>
+  <circle cx="282" cy="40" r="1.4" fill="#f8e5df"/>
+  <circle cx="288" cy="40" r="1.4" fill="#f8e5df"/>
+
+  <!-- COVER ARTWORK: "Life's Not Out to Get You" (Ricardo Cavolo Folk-Art Palette: Gold, Crimson Fire, Deep Blue, Ink Black) -->
+  <g filter="url(#coverShadowDec)">
+    <g clip-path="url(#coverClipDec)">
+      <!-- Golden sunburst sky -->
+      <rect x="44" y="54" width="236" height="236" fill="url(#lnotgySky)"/>
+      <!-- Folk-art sunburst rays -->
+      <g fill="#fef08a" opacity="0.38">
+        <polygon points="162,162 44,78 44,104"/>
+        <polygon points="162,162 84,54 114,54"/>
+        <polygon points="162,162 150,54 174,54"/>
+        <polygon points="162,162 210,54 240,54"/>
+        <polygon points="162,162 280,78 280,104"/>
+        <polygon points="162,162 44,145 44,168"/>
+        <polygon points="162,162 280,145 280,168"/>
+      </g>
+      <!-- Deep Blue Folk-Art Clouds & Rolling Wasteland Hills -->
+      <path d="M44,116 Q66,102 86,112 Q100,100 118,114 L44,122 Z" fill="#1e3a8a" stroke="#09090b" stroke-width="2"/>
+      <path d="M280,118 Q258,104 240,114 Q224,102 206,116 L280,124 Z" fill="#1e3a8a" stroke="#09090b" stroke-width="2"/>
+      <!-- Rising Fiery Crimson Flames behind town/house -->
+      <path d="M72,226 Q62,168 96,138 Q92,164 112,150 Q114,112 146,96 Q142,130 162,118 Q182,130 178,96 Q210,112 212,150 Q232,164 228,138 Q262,168 252,226 Z" fill="url(#lnotgyFlame)" stroke="#09090b" stroke-width="2.6" stroke-linejoin="round"/>
+      <path d="M98,224 Q96,184 124,162 Q128,180 146,144 Q162,166 178,144 Q196,180 200,162 Q228,184 226,224 Z" fill="#fbbf24" stroke="#09090b" stroke-width="2.2" stroke-linejoin="round"/>
+      <!-- Deep Blue Hills -->
+      <path d="M44,218 Q100,188 162,208 Q224,188 280,218 L280,290 L44,290 Z" fill="url(#lnotgyHill)" stroke="#09090b" stroke-width="2.6"/>
+      <!-- Folk-Art House with Rose Red Door ("Your perfect house with rose red doors") -->
+      <g stroke="#09090b" stroke-width="2.4" stroke-linejoin="round">
+        <!-- Chimney & smoke -->
+        <rect x="190" y="142" width="12" height="24" fill="#991b1b"/>
+        <!-- Main house body -->
+        <rect x="116" y="172" width="92" height="62" fill="#fef3c7"/>
+        <!-- Pitched roof -->
+        <polygon points="106,174 162,132 218,174" fill="#dc2626"/>
+        <!-- Glowing yellow windows -->
+        <rect x="125" y="186" width="17" height="19" rx="2" fill="#facc15"/>
+        <line x1="133.5" y1="186" x2="133.5" y2="205" stroke-width="1.6"/>
+        <line x1="125" y1="195.5" x2="142" y2="195.5" stroke-width="1.6"/>
+        <rect x="182" y="186" width="17" height="19" rx="2" fill="#facc15"/>
+        <line x1="190.5" y1="186" x2="190.5" y2="205" stroke-width="1.6"/>
+        <line x1="182" y1="195.5" x2="199" y2="195.5" stroke-width="1.6"/>
+        <!-- Iconic Rose Red Door -->
+        <path d="M150,234 V196 A12,12 0 0,1 174,196 V234 Z" fill="#be123c"/>
+        <circle cx="168" cy="215" r="2.2" fill="#fde047" stroke-width="1"/>
+        <!-- Roof folk-art eye emblem -->
+        <ellipse cx="162" cy="156" rx="11" ry="6" fill="#ffffff"/>
+        <circle cx="162" cy="156" r="3.4" fill="#1e3a8a"/>
+        <circle cx="162" cy="156" r="1.4" fill="#09090b"/>
+      </g>
+      <!-- Folk-Art Stars & Sparkles -->
+      <g fill="#ffffff" stroke="#09090b" stroke-width="1.2">
+        <polygon points="74,158 76.5,163.5 82,166 76.5,168.5 74,174 71.5,168.5 66,166 71.5,163.5"/>
+        <polygon points="250,158 252.5,163.5 258,166 252.5,168.5 250,174 247.5,168.5 242,166 247.5,163.5"/>
+        <circle cx="62" cy="196" r="3" fill="#facc15"/>
+        <circle cx="262" cy="196" r="3" fill="#facc15"/>
+      </g>
+      <!-- Top Band Title: NECK DEEP -->
+      <text x="162" y="90" text-anchor="middle" class="cov-band">NECK DEEP</text>
+      <!-- Bottom Album Scroll Banner -->
+      <rect x="44" y="252" width="236" height="38" fill="#09090b"/>
+      <line x1="44" y1="252" x2="280" y2="252" stroke="#facc15" stroke-width="2.2"/>
+      <text x="162" y="275" text-anchor="middle" class="cov-sub">LIFE&apos;S NOT OUT TO GET YOU</text>
+      <!-- Crisp inner ink frame -->
+      <rect x="44" y="54" width="236" height="236" rx="10" fill="none" stroke="#09090b" stroke-width="3"/>
+    </g>
+  </g>
+
+  <text x="34" y="324" class="song-title">December</text>
+  <text x="34" y="343" class="song-artist">Neck Deep</text>
+  <g transform="translate(278 325)">
+    <circle r="11" fill="#1DB954"/>
+    <path d="M-4.5 0.5 L-1 4 L5 -3.5" fill="none" stroke="#0d1117" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <rect x="34" y="360" width="258" height="4" rx="2" fill="#ffffff" fill-opacity="0.22"/>
+  <rect x="34" y="360" width="0" height="4" rx="2" fill="#ffffff">
+    <animate attributeName="width" from="0" to="258" dur="219s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="34" cy="362" r="5.5" fill="#ffffff">
+    <animate attributeName="cx" from="34" to="292" dur="219s" repeatCount="indefinite"/>
+  </circle>
+
+  <g clip-path="url(#digitClipElDec)">
+    <g transform="translate(34 381)">
+      <text class="time-txt" x="0" y="0">0<tspan x="0" dy="15">1</tspan><tspan x="0" dy="15">2</tspan><tspan x="0" dy="15">3</tspan></text>
+      <animateTransform attributeName="transform" type="translate" additive="sum" calcMode="discrete" values="0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45" keyTimes="0;0.00457;0.00913;0.0137;0.01826;0.02283;0.0274;0.03196;0.03653;0.0411;0.04566;0.05023;0.05479;0.05936;0.06393;0.06849;0.07306;0.07763;0.08219;0.08676;0.09132;0.09589;0.10046;0.10502;0.10959;0.11416;0.11872;0.12329;0.12785;0.13242;0.13699;0.14155;0.14612;0.15068;0.15525;0.15982;0.16438;0.16895;0.17352;0.17808;0.18265;0.18721;0.19178;0.19635;0.20091;0.20548;0.21005;0.21461;0.21918;0.22374;0.22831;0.23288;0.23744;0.24201;0.24658;0.25114;0.25571;0.26027;0.26484;0.26941;0.27397;0.27854;0.28311;0.28767;0.29224;0.2968;0.30137;0.30594;0.3105;0.31507;0.31963;0.3242;0.32877;0.33333;0.3379;0.34247;0.34703;0.3516;0.35616;0.36073;0.3653;0.36986;0.37443;0.379;0.38356;0.38813;0.39269;0.39726;0.40183;0.40639;0.41096;0.41553;0.42009;0.42466;0.42922;0.43379;0.43836;0.44292;0.44749;0.45205;0.45662;0.46119;0.46575;0.47032;0.47489;0.47945;0.48402;0.48858;0.49315;0.49772;0.50228;0.50685;0.51142;0.51598;0.52055;0.52511;0.52968;0.53425;0.53881;0.54338;0.54795;0.55251;0.55708;0.56164;0.56621;0.57078;0.57534;0.57991;0.58447;0.58904;0.59361;0.59817;0.60274;0.60731;0.61187;0.61644;0.621;0.62557;0.63014;0.6347;0.63927;0.64384;0.6484;0.65297;0.65753;0.6621;0.66667;0.67123;0.6758;0.68037;0.68493;0.6895;0.69406;0.69863;0.7032;0.70776;0.71233;0.71689;0.72146;0.72603;0.73059;0.73516;0.73973;0.74429;0.74886;0.75342;0.75799;0.76256;0.76712;0.77169;0.77626;0.78082;0.78539;0.78995;0.79452;0.79909;0.80365;0.80822;0.81279;0.81735;0.82192;0.82648;0.83105;0.83562;0.84018;0.84475;0.84932;0.85388;0.85845;0.86301;0.86758;0.87215;0.87671;0.88128;0.88584;0.89041;0.89498;0.89954;0.90411;0.90868;0.91324;0.91781;0.92237;0.92694;0.93151;0.93607;0.94064;0.94521;0.94977;0.95434;0.9589;0.96347;0.96804;0.9726;0.97717;0.98174;0.9863;0.99087;0.99543" dur="219s" repeatCount="indefinite"/>
+    </g>
+    <text class="time-txt" x="41" y="381">:</text>
+    <g transform="translate(45 381)">
+      <text class="time-txt" x="0" y="0">0<tspan x="0" dy="15">1</tspan><tspan x="0" dy="15">2</tspan><tspan x="0" dy="15">3</tspan><tspan x="0" dy="15">4</tspan><tspan x="0" dy="15">5</tspan></text>
+      <animateTransform attributeName="transform" type="translate" additive="sum" calcMode="discrete" values="0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45" keyTimes="0;0.00457;0.00913;0.0137;0.01826;0.02283;0.0274;0.03196;0.03653;0.0411;0.04566;0.05023;0.05479;0.05936;0.06393;0.06849;0.07306;0.07763;0.08219;0.08676;0.09132;0.09589;0.10046;0.10502;0.10959;0.11416;0.11872;0.12329;0.12785;0.13242;0.13699;0.14155;0.14612;0.15068;0.15525;0.15982;0.16438;0.16895;0.17352;0.17808;0.18265;0.18721;0.19178;0.19635;0.20091;0.20548;0.21005;0.21461;0.21918;0.22374;0.22831;0.23288;0.23744;0.24201;0.24658;0.25114;0.25571;0.26027;0.26484;0.26941;0.27397;0.27854;0.28311;0.28767;0.29224;0.2968;0.30137;0.30594;0.3105;0.31507;0.31963;0.3242;0.32877;0.33333;0.3379;0.34247;0.34703;0.3516;0.35616;0.36073;0.3653;0.36986;0.37443;0.379;0.38356;0.38813;0.39269;0.39726;0.40183;0.40639;0.41096;0.41553;0.42009;0.42466;0.42922;0.43379;0.43836;0.44292;0.44749;0.45205;0.45662;0.46119;0.46575;0.47032;0.47489;0.47945;0.48402;0.48858;0.49315;0.49772;0.50228;0.50685;0.51142;0.51598;0.52055;0.52511;0.52968;0.53425;0.53881;0.54338;0.54795;0.55251;0.55708;0.56164;0.56621;0.57078;0.57534;0.57991;0.58447;0.58904;0.59361;0.59817;0.60274;0.60731;0.61187;0.61644;0.621;0.62557;0.63014;0.6347;0.63927;0.64384;0.6484;0.65297;0.65753;0.6621;0.66667;0.67123;0.6758;0.68037;0.68493;0.6895;0.69406;0.69863;0.7032;0.70776;0.71233;0.71689;0.72146;0.72603;0.73059;0.73516;0.73973;0.74429;0.74886;0.75342;0.75799;0.76256;0.76712;0.77169;0.77626;0.78082;0.78539;0.78995;0.79452;0.79909;0.80365;0.80822;0.81279;0.81735;0.82192;0.82648;0.83105;0.83562;0.84018;0.84475;0.84932;0.85388;0.85845;0.86301;0.86758;0.87215;0.87671;0.88128;0.88584;0.89041;0.89498;0.89954;0.90411;0.90868;0.91324;0.91781;0.92237;0.92694;0.93151;0.93607;0.94064;0.94521;0.94977;0.95434;0.9589;0.96347;0.96804;0.9726;0.97717;0.98174;0.9863;0.99087;0.99543" dur="219s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(52 381)">
+      <text class="time-txt" x="0" y="0">0<tspan x="0" dy="15">1</tspan><tspan x="0" dy="15">2</tspan><tspan x="0" dy="15">3</tspan><tspan x="0" dy="15">4</tspan><tspan x="0" dy="15">5</tspan><tspan x="0" dy="15">6</tspan><tspan x="0" dy="15">7</tspan><tspan x="0" dy="15">8</tspan><tspan x="0" dy="15">9</tspan></text>
+      <animateTransform attributeName="transform" type="translate" additive="sum" calcMode="discrete" values="0 0;0 -15;0 -30;0 -45;0 -60;0 -75;0 -90;0 -105;0 -120;0 -135;0 0;0 -15;0 -30;0 -45;0 -60;0 -75;0 -90;0 -105;0 -120;0 -135;0 0;0 -15;0 -30;0 -45;0 -60;0 -75;0 -90;0 -105;0 -120;0 -135;0 0;0 -15;0 -30;0 -45;0 -60;0 -75;0 -90;0 -105;0 -120;0 -135;0 0;0 -15;0 -30;0 -45;0 -60;0 -75;0 -90;0 -105;0 -120;0 -135;0 0;0 -15;0 -30;0 -45;0 -60;0 -75;0 -90;0 -105;0 -120;0 -135;0 0;0 -15;0 -30;0 -45;0 -60;0 -75;0 -90;0 -105;0 -120;0 -135;0 0;0 -15;0 -30;0 -45;0 -60;0 -75;0 -90;0 -105;0 -120;0 -135;0 0;0 -15;0 -30;0 -45;0 -60;0 -75;0 -90;0 -105;0 -120;0 -135;0 0;0 -15;0 -30;0 -45;0 -60;0 -75;0 -90;0 -105;0 -120;0 -135;0 0;0 -15;0 -30;0 -45;0 -60;0 -75;0 -90;0 -105;0 -120;0 -135;0 0;0 -15;0 -30;0 -45;0 -60;0 -75;0 -90;0 -105;0 -120;0 -135;0 0;0 -15;0 -30;0 -45;0 -60;0 -75;0 -90;0 -105;0 -120;0 -135;0 0;0 -15;0 -30;0 -45;0 -60;0 -75;0 -90;0 -105;0 -120;0 -135;0 0;0 -15;0 -30;0 -45;0 -60;0 -75;0 -90;0 -105;0 -120;0 -135;0 0;0 -15;0 -30;0 -45;0 -60;0 -75;0 -90;0 -105;0 -120;0 -135;0 0;0 -15;0 -30;0 -45;0 -60;0 -75;0 -90;0 -105;0 -120;0 -135;0 0;0 -15;0 -30;0 -45;0 -60;0 -75;0 -90;0 -105;0 -120;0 -135;0 0;0 -15;0 -30;0 -45;0 -60;0 -75;0 -90;0 -105;0 -120;0 -135;0 0;0 -15;0 -30;0 -45;0 -60;0 -75;0 -90;0 -105;0 -120;0 -135;0 0;0 -15;0 -30;0 -45;0 -60;0 -75;0 -90;0 -105;0 -120;0 -135;0 0;0 -15;0 -30;0 -45;0 -60;0 -75;0 -90;0 -105;0 -120" keyTimes="0;0.00457;0.00913;0.0137;0.01826;0.02283;0.0274;0.03196;0.03653;0.0411;0.04566;0.05023;0.05479;0.05936;0.06393;0.06849;0.07306;0.07763;0.08219;0.08676;0.09132;0.09589;0.10046;0.10502;0.10959;0.11416;0.11872;0.12329;0.12785;0.13242;0.13699;0.14155;0.14612;0.15068;0.15525;0.15982;0.16438;0.16895;0.17352;0.17808;0.18265;0.18721;0.19178;0.19635;0.20091;0.20548;0.21005;0.21461;0.21918;0.22374;0.22831;0.23288;0.23744;0.24201;0.24658;0.25114;0.25571;0.26027;0.26484;0.26941;0.27397;0.27854;0.28311;0.28767;0.29224;0.2968;0.30137;0.30594;0.3105;0.31507;0.31963;0.3242;0.32877;0.33333;0.3379;0.34247;0.34703;0.3516;0.35616;0.36073;0.3653;0.36986;0.37443;0.379;0.38356;0.38813;0.39269;0.39726;0.40183;0.40639;0.41096;0.41553;0.42009;0.42466;0.42922;0.43379;0.43836;0.44292;0.44749;0.45205;0.45662;0.46119;0.46575;0.47032;0.47489;0.47945;0.48402;0.48858;0.49315;0.49772;0.50228;0.50685;0.51142;0.51598;0.52055;0.52511;0.52968;0.53425;0.53881;0.54338;0.54795;0.55251;0.55708;0.56164;0.56621;0.57078;0.57534;0.57991;0.58447;0.58904;0.59361;0.59817;0.60274;0.60731;0.61187;0.61644;0.621;0.62557;0.63014;0.6347;0.63927;0.64384;0.6484;0.65297;0.65753;0.6621;0.66667;0.67123;0.6758;0.68037;0.68493;0.6895;0.69406;0.69863;0.7032;0.70776;0.71233;0.71689;0.72146;0.72603;0.73059;0.73516;0.73973;0.74429;0.74886;0.75342;0.75799;0.76256;0.76712;0.77169;0.77626;0.78082;0.78539;0.78995;0.79452;0.79909;0.80365;0.80822;0.81279;0.81735;0.82192;0.82648;0.83105;0.83562;0.84018;0.84475;0.84932;0.85388;0.85845;0.86301;0.86758;0.87215;0.87671;0.88128;0.88584;0.89041;0.89498;0.89954;0.90411;0.90868;0.91324;0.91781;0.92237;0.92694;0.93151;0.93607;0.94064;0.94521;0.94977;0.95434;0.9589;0.96347;0.96804;0.9726;0.97717;0.98174;0.9863;0.99087;0.99543" dur="219s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <g clip-path="url(#digitClipRemDec)">
+    <text class="time-txt" x="261" y="381">-</text>
+    <g transform="translate(266 381)">
+      <text class="time-txt" x="0" y="0">0<tspan x="0" dy="15">1</tspan><tspan x="0" dy="15">2</tspan><tspan x="0" dy="15">3</tspan></text>
+      <animateTransform attributeName="transform" type="translate" additive="sum" calcMode="discrete" values="0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0" keyTimes="0;0.00457;0.00913;0.0137;0.01826;0.02283;0.0274;0.03196;0.03653;0.0411;0.04566;0.05023;0.05479;0.05936;0.06393;0.06849;0.07306;0.07763;0.08219;0.08676;0.09132;0.09589;0.10046;0.10502;0.10959;0.11416;0.11872;0.12329;0.12785;0.13242;0.13699;0.14155;0.14612;0.15068;0.15525;0.15982;0.16438;0.16895;0.17352;0.17808;0.18265;0.18721;0.19178;0.19635;0.20091;0.20548;0.21005;0.21461;0.21918;0.22374;0.22831;0.23288;0.23744;0.24201;0.24658;0.25114;0.25571;0.26027;0.26484;0.26941;0.27397;0.27854;0.28311;0.28767;0.29224;0.2968;0.30137;0.30594;0.3105;0.31507;0.31963;0.3242;0.32877;0.33333;0.3379;0.34247;0.34703;0.3516;0.35616;0.36073;0.3653;0.36986;0.37443;0.379;0.38356;0.38813;0.39269;0.39726;0.40183;0.40639;0.41096;0.41553;0.42009;0.42466;0.42922;0.43379;0.43836;0.44292;0.44749;0.45205;0.45662;0.46119;0.46575;0.47032;0.47489;0.47945;0.48402;0.48858;0.49315;0.49772;0.50228;0.50685;0.51142;0.51598;0.52055;0.52511;0.52968;0.53425;0.53881;0.54338;0.54795;0.55251;0.55708;0.56164;0.56621;0.57078;0.57534;0.57991;0.58447;0.58904;0.59361;0.59817;0.60274;0.60731;0.61187;0.61644;0.621;0.62557;0.63014;0.6347;0.63927;0.64384;0.6484;0.65297;0.65753;0.6621;0.66667;0.67123;0.6758;0.68037;0.68493;0.6895;0.69406;0.69863;0.7032;0.70776;0.71233;0.71689;0.72146;0.72603;0.73059;0.73516;0.73973;0.74429;0.74886;0.75342;0.75799;0.76256;0.76712;0.77169;0.77626;0.78082;0.78539;0.78995;0.79452;0.79909;0.80365;0.80822;0.81279;0.81735;0.82192;0.82648;0.83105;0.83562;0.84018;0.84475;0.84932;0.85388;0.85845;0.86301;0.86758;0.87215;0.87671;0.88128;0.88584;0.89041;0.89498;0.89954;0.90411;0.90868;0.91324;0.91781;0.92237;0.92694;0.93151;0.93607;0.94064;0.94521;0.94977;0.95434;0.9589;0.96347;0.96804;0.9726;0.97717;0.98174;0.9863;0.99087;0.99543" dur="219s" repeatCount="indefinite"/>
+    </g>
+    <text class="time-txt" x="273" y="381">:</text>
+    <g transform="translate(277 381)">
+      <text class="time-txt" x="0" y="0">0<tspan x="0" dy="15">1</tspan><tspan x="0" dy="15">2</tspan><tspan x="0" dy="15">3</tspan><tspan x="0" dy="15">4</tspan><tspan x="0" dy="15">5</tspan></text>
+      <animateTransform attributeName="transform" type="translate" additive="sum" calcMode="discrete" values="0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 -75;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -60;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -45;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -30;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 -15;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0" keyTimes="0;0.00457;0.00913;0.0137;0.01826;0.02283;0.0274;0.03196;0.03653;0.0411;0.04566;0.05023;0.05479;0.05936;0.06393;0.06849;0.07306;0.07763;0.08219;0.08676;0.09132;0.09589;0.10046;0.10502;0.10959;0.11416;0.11872;0.12329;0.12785;0.13242;0.13699;0.14155;0.14612;0.15068;0.15525;0.15982;0.16438;0.16895;0.17352;0.17808;0.18265;0.18721;0.19178;0.19635;0.20091;0.20548;0.21005;0.21461;0.21918;0.22374;0.22831;0.23288;0.23744;0.24201;0.24658;0.25114;0.25571;0.26027;0.26484;0.26941;0.27397;0.27854;0.28311;0.28767;0.29224;0.2968;0.30137;0.30594;0.3105;0.31507;0.31963;0.3242;0.32877;0.33333;0.3379;0.34247;0.34703;0.3516;0.35616;0.36073;0.3653;0.36986;0.37443;0.379;0.38356;0.38813;0.39269;0.39726;0.40183;0.40639;0.41096;0.41553;0.42009;0.42466;0.42922;0.43379;0.43836;0.44292;0.44749;0.45205;0.45662;0.46119;0.46575;0.47032;0.47489;0.47945;0.48402;0.48858;0.49315;0.49772;0.50228;0.50685;0.51142;0.51598;0.52055;0.52511;0.52968;0.53425;0.53881;0.54338;0.54795;0.55251;0.55708;0.56164;0.56621;0.57078;0.57534;0.57991;0.58447;0.58904;0.59361;0.59817;0.60274;0.60731;0.61187;0.61644;0.621;0.62557;0.63014;0.6347;0.63927;0.64384;0.6484;0.65297;0.65753;0.6621;0.66667;0.67123;0.6758;0.68037;0.68493;0.6895;0.69406;0.69863;0.7032;0.70776;0.71233;0.71689;0.72146;0.72603;0.73059;0.73516;0.73973;0.74429;0.74886;0.75342;0.75799;0.76256;0.76712;0.77169;0.77626;0.78082;0.78539;0.78995;0.79452;0.79909;0.80365;0.80822;0.81279;0.81735;0.82192;0.82648;0.83105;0.83562;0.84018;0.84475;0.84932;0.85388;0.85845;0.86301;0.86758;0.87215;0.87671;0.88128;0.88584;0.89041;0.89498;0.89954;0.90411;0.90868;0.91324;0.91781;0.92237;0.92694;0.93151;0.93607;0.94064;0.94521;0.94977;0.95434;0.9589;0.96347;0.96804;0.9726;0.97717;0.98174;0.9863;0.99087;0.99543" dur="219s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(284 381)">
+      <text class="time-txt" x="0" y="0">0<tspan x="0" dy="15">1</tspan><tspan x="0" dy="15">2</tspan><tspan x="0" dy="15">3</tspan><tspan x="0" dy="15">4</tspan><tspan x="0" dy="15">5</tspan><tspan x="0" dy="15">6</tspan><tspan x="0" dy="15">7</tspan><tspan x="0" dy="15">8</tspan><tspan x="0" dy="15">9</tspan></text>
+      <animateTransform attributeName="transform" type="translate" additive="sum" calcMode="discrete" values="0 -135;0 -120;0 -105;0 -90;0 -75;0 -60;0 -45;0 -30;0 -15;0 0;0 -135;0 -120;0 -105;0 -90;0 -75;0 -60;0 -45;0 -30;0 -15;0 0;0 -135;0 -120;0 -105;0 -90;0 -75;0 -60;0 -45;0 -30;0 -15;0 0;0 -135;0 -120;0 -105;0 -90;0 -75;0 -60;0 -45;0 -30;0 -15;0 0;0 -135;0 -120;0 -105;0 -90;0 -75;0 -60;0 -45;0 -30;0 -15;0 0;0 -135;0 -120;0 -105;0 -90;0 -75;0 -60;0 -45;0 -30;0 -15;0 0;0 -135;0 -120;0 -105;0 -90;0 -75;0 -60;0 -45;0 -30;0 -15;0 0;0 -135;0 -120;0 -105;0 -90;0 -75;0 -60;0 -45;0 -30;0 -15;0 0;0 -135;0 -120;0 -105;0 -90;0 -75;0 -60;0 -45;0 -30;0 -15;0 0;0 -135;0 -120;0 -105;0 -90;0 -75;0 -60;0 -45;0 -30;0 -15;0 0;0 -135;0 -120;0 -105;0 -90;0 -75;0 -60;0 -45;0 -30;0 -15;0 0;0 -135;0 -120;0 -105;0 -90;0 -75;0 -60;0 -45;0 -30;0 -15;0 0;0 -135;0 -120;0 -105;0 -90;0 -75;0 -60;0 -45;0 -30;0 -15;0 0;0 -135;0 -120;0 -105;0 -90;0 -75;0 -60;0 -45;0 -30;0 -15;0 0;0 -135;0 -120;0 -105;0 -90;0 -75;0 -60;0 -45;0 -30;0 -15;0 0;0 -135;0 -120;0 -105;0 -90;0 -75;0 -60;0 -45;0 -30;0 -15;0 0;0 -135;0 -120;0 -105;0 -90;0 -75;0 -60;0 -45;0 -30;0 -15;0 0;0 -135;0 -120;0 -105;0 -90;0 -75;0 -60;0 -45;0 -30;0 -15;0 0;0 -135;0 -120;0 -105;0 -90;0 -75;0 -60;0 -45;0 -30;0 -15;0 0;0 -135;0 -120;0 -105;0 -90;0 -75;0 -60;0 -45;0 -30;0 -15;0 0;0 -135;0 -120;0 -105;0 -90;0 -75;0 -60;0 -45;0 -30;0 -15;0 0;0 -135;0 -120;0 -105;0 -90;0 -75;0 -60;0 -45;0 -30;0 -15" keyTimes="0;0.00457;0.00913;0.0137;0.01826;0.02283;0.0274;0.03196;0.03653;0.0411;0.04566;0.05023;0.05479;0.05936;0.06393;0.06849;0.07306;0.07763;0.08219;0.08676;0.09132;0.09589;0.10046;0.10502;0.10959;0.11416;0.11872;0.12329;0.12785;0.13242;0.13699;0.14155;0.14612;0.15068;0.15525;0.15982;0.16438;0.16895;0.17352;0.17808;0.18265;0.18721;0.19178;0.19635;0.20091;0.20548;0.21005;0.21461;0.21918;0.22374;0.22831;0.23288;0.23744;0.24201;0.24658;0.25114;0.25571;0.26027;0.26484;0.26941;0.27397;0.27854;0.28311;0.28767;0.29224;0.2968;0.30137;0.30594;0.3105;0.31507;0.31963;0.3242;0.32877;0.33333;0.3379;0.34247;0.34703;0.3516;0.35616;0.36073;0.3653;0.36986;0.37443;0.379;0.38356;0.38813;0.39269;0.39726;0.40183;0.40639;0.41096;0.41553;0.42009;0.42466;0.42922;0.43379;0.43836;0.44292;0.44749;0.45205;0.45662;0.46119;0.46575;0.47032;0.47489;0.47945;0.48402;0.48858;0.49315;0.49772;0.50228;0.50685;0.51142;0.51598;0.52055;0.52511;0.52968;0.53425;0.53881;0.54338;0.54795;0.55251;0.55708;0.56164;0.56621;0.57078;0.57534;0.57991;0.58447;0.58904;0.59361;0.59817;0.60274;0.60731;0.61187;0.61644;0.621;0.62557;0.63014;0.6347;0.63927;0.64384;0.6484;0.65297;0.65753;0.6621;0.66667;0.67123;0.6758;0.68037;0.68493;0.6895;0.69406;0.69863;0.7032;0.70776;0.71233;0.71689;0.72146;0.72603;0.73059;0.73516;0.73973;0.74429;0.74886;0.75342;0.75799;0.76256;0.76712;0.77169;0.77626;0.78082;0.78539;0.78995;0.79452;0.79909;0.80365;0.80822;0.81279;0.81735;0.82192;0.82648;0.83105;0.83562;0.84018;0.84475;0.84932;0.85388;0.85845;0.86301;0.86758;0.87215;0.87671;0.88128;0.88584;0.89041;0.89498;0.89954;0.90411;0.90868;0.91324;0.91781;0.92237;0.92694;0.93151;0.93607;0.94064;0.94521;0.94977;0.95434;0.9589;0.96347;0.96804;0.9726;0.97717;0.98174;0.9863;0.99087;0.99543" dur="219s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <g stroke="#ffffff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+    <path d="M36 416 H42 L51 426 H56"/>
+    <path d="M36 426 H42 L45 423"/>
+    <path d="M48 419 L51 416 H56"/>
+    <path d="M54 413 L57 416 L54 419"/>
+    <path d="M54 423 L57 426 L54 429"/>
+  </g>
+  <g fill="#ffffff">
+    <rect x="90" y="412" width="3" height="17" rx="1"/>
+    <polygon points="107,412 107,429 93,420.5"/>
+  </g>
+  <g transform="translate(163 421)">
+    <circle r="26" fill="#ffffff" opacity="0.14" filter="url(#neonOuterDec)">
+      <animate attributeName="r" values="24;29;24" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="24" fill="#ffffff"/>
+    <rect x="-6.2" y="-8.5" width="4.2" height="17" rx="1.4" fill="#0d1117"/>
+    <rect x="2" y="-8.5" width="4.2" height="17" rx="1.4" fill="#0d1117"/>
+  </g>
+  <g fill="#ffffff">
+    <polygon points="219,412 219,429 233,420.5"/>
+    <rect x="233.5" y="412" width="3" height="17" rx="1"/>
+  </g>
+  <g stroke="#1DB954" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M270 418 V416 A3.5 3.5 0 0 1 273.5 412.5 H287 A3.5 3.5 0 0 1 290.5 416 V420"/>
+    <path d="M290.5 423 V425 A3.5 3.5 0 0 1 287 428.5 H273.5 A3.5 3.5 0 0 1 270 425 V422"/>
+    <path d="M284 410 L288 412.5 L284 415"/>
+    <path d="M276 426 L272 428.5 L276 431"/>
+    <circle cx="280" cy="434" r="1.4" fill="#1DB954" stroke="none"/>
+  </g>
+
+  <g transform="translate(34 468)">
+    <rect x="0" y="0" width="14" height="10" rx="1.8" fill="none" stroke="#1DB954" stroke-width="1.5"/>
+    <line x1="-2" y1="13" x2="16" y2="13" stroke="#1DB954" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="22" y="10" class="device-txt">STEVENM</text>
+  </g>
+  <g stroke="#e6c4ba" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M250 473 V481 H262 V473"/>
+    <path d="M256 476 V466"/>
+    <path d="M253 469 L256 466 L259 469"/>
+    <line x1="276" y1="468" x2="291" y2="468"/>
+    <line x1="276" y1="474" x2="291" y2="474"/>
+    <line x1="276" y1="480" x2="286" y2="480"/>
+  </g>
+
+  <!-- RIGHT PANEL: Spotify Desktop Scrolling Lyrics -->
+  <rect x="318" y="20" width="562" height="480" rx="16" fill="url(#lyricsBgDec)"/>
+
+  <circle cx="348" cy="42" r="3.5" fill="#1DB954">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="360" y="46" class="lyric-header">LYRICS &#183; CLICK ANYWHERE TO LISTEN WITH AUDIO &#8599;</text>
+
+  <g clip-path="url(#lyricsClipDec)">
+    <g transform="translate(324 58)">
+      <g>
+      <text x="36" y="0" class="lyric-line" fill="#ffffff">♪<animate attributeName="fill" calcMode="discrete" values="#ffffff;#9e6356;#9e6356" keyTimes="0;0.02374;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="38" class="lyric-line" fill="#f0b8a8">Stumbled &apos;round the block a thousand times<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.02374;0.03836;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="76" class="lyric-line" fill="#f0b8a8">You missed every call that I had tried<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.03836;0.05297;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="114" class="lyric-line" fill="#f0b8a8">So now I&apos;m giving up<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.05297;0.06119;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="152" class="lyric-line" fill="#f0b8a8">A heartbreak in mid December<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.06119;0.07443;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="190" class="lyric-line" fill="#f0b8a8">You don&apos;t give a fuck<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.07443;0.08219;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="228" class="lyric-line" fill="#f0b8a8">You&apos;d never remember me<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.08219;0.09269;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="266" class="lyric-line" fill="#f0b8a8">While you&apos;re pulling on his jeans<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.09269;0.10639;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="304" class="lyric-line" fill="#f0b8a8">Getting lost in the big city<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.10639;0.12511;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="342" class="lyric-line" fill="#f0b8a8">I was looking out our window<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.12511;0.1411;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="380" class="lyric-line" fill="#f0b8a8">Watching all the cars go<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.1411;0.15571;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="418" class="lyric-line" fill="#f0b8a8">Wondering if I&apos;ll see Chicago<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.15571;0.17169;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="456" class="lyric-line" fill="#f0b8a8">Or a sunset on the west coast<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.17169;0.18721;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="494" class="lyric-line" fill="#f0b8a8">Or will I die in the cold?<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.18721;0.20228;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="532" class="lyric-line" fill="#f0b8a8">Feeling blue and alone<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.20228;0.21689;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="570" class="lyric-line" fill="#f0b8a8">I wonder if you&apos;ll ever hear this song<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.21689;0.23105;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="608" class="lyric-line" fill="#f0b8a8">On your stereo<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.23105;0.24429;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="646" class="lyric-line" fill="#f0b8a8">I hope you get your ballroom floor<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.24429;0.25982;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="684" class="lyric-line" fill="#f0b8a8">Your perfect house with rose red doors<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.25982;0.27534;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="722" class="lyric-line" fill="#f0b8a8">I&apos;m the last thing you&apos;d remember<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.27534;0.29041;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="760" class="lyric-line" fill="#f0b8a8">It&apos;s been a long, lonely December<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.29041;0.30594;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="798" class="lyric-line" fill="#f0b8a8">I wish I&apos;d known that less is more<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.30594;0.321;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="836" class="lyric-line" fill="#f0b8a8">But I was passed out on the floor<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.321;0.33607;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="874" class="lyric-line" fill="#f0b8a8">And that&apos;s the last thing I remember<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.33607;0.35114;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="912" class="lyric-line" fill="#f0b8a8">It&apos;s been a long, lonely December<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.35114;0.36621;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="950" class="lyric-line" fill="#f0b8a8">Cast me aside to show yourself<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.36621;0.37717;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="988" class="lyric-line" fill="#f0b8a8">In a better light<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.37717;0.38584;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="1026" class="lyric-line" fill="#f0b8a8">I came out grieving, barely breathing<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.38584;0.40091;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="1064" class="lyric-line" fill="#f0b8a8">And you came out alright<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.40091;0.41918;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="1102" class="lyric-line" fill="#f0b8a8">But I&apos;m sure you&apos;ll take his hand<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.41918;0.43333;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="1140" class="lyric-line" fill="#f0b8a8">I hope he&apos;s better than I ever could have been<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.43333;0.44977;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="1178" class="lyric-line" fill="#f0b8a8">My mistakes were not intentions<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.44977;0.46301;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="1216" class="lyric-line" fill="#f0b8a8">This is a list of my confessions<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.46301;0.47717;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="1254" class="lyric-line" fill="#f0b8a8">I couldn&apos;t say<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.47717;0.49224;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="1292" class="lyric-line" fill="#f0b8a8">♪<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.49224;0.52146;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="1330" class="lyric-line" fill="#f0b8a8">Pain is never permanent<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.52146;0.53333;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="1368" class="lyric-line" fill="#f0b8a8">But tonight it&apos;s killing me<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.53333;0.54886;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="1406" class="lyric-line" fill="#f0b8a8">I hope you get your ballroom floor<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.54886;0.56393;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="1444" class="lyric-line" fill="#f0b8a8">Your perfect house with rose red doors<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.56393;0.57945;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="1482" class="lyric-line" fill="#f0b8a8">I&apos;m the last thing you&apos;d remember<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.57945;0.59452;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="1520" class="lyric-line" fill="#f0b8a8">It&apos;s been a long, lonely December<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.59452;0.60959;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="1558" class="lyric-line" fill="#f0b8a8">I wish I&apos;d known that less is more<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.60959;0.62466;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="1596" class="lyric-line" fill="#f0b8a8">But I was passed out on the floor<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.62466;0.63973;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="1634" class="lyric-line" fill="#f0b8a8">And that&apos;s the last thing I remember<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.63973;0.65479;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="1672" class="lyric-line" fill="#f0b8a8">It&apos;s been a long, lonely December<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.65479;0.67215;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="1710" class="lyric-line" fill="#f0b8a8">♪<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.67215;0.72694;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="1748" class="lyric-line" fill="#f0b8a8">I miss your face<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.72694;0.73516;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="1786" class="lyric-line" fill="#f0b8a8">You&apos;re in my head<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.73516;0.74338;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="1824" class="lyric-line" fill="#f0b8a8">There&apos;s so many things that I should have said<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.74338;0.7589;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="1862" class="lyric-line" fill="#f0b8a8">A year of suffering, a lesson learned<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.7589;0.78904;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="1900" class="lyric-line" fill="#f0b8a8">I miss your face (miss your face)<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.78904;0.7968;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="1938" class="lyric-line" fill="#f0b8a8">You&apos;re in my head<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.7968;0.80457;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="1976" class="lyric-line" fill="#f0b8a8">There&apos;s so many things that I should have said<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.80457;0.82009;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="2014" class="lyric-line" fill="#f0b8a8">A year of suffering, a lesson learned<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.82009;0.85023;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="2052" class="lyric-line" fill="#f0b8a8">I hope you get your ballroom floor<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.85023;0.86575;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="2090" class="lyric-line" fill="#f0b8a8">Your perfect house with rose red doors<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.86575;0.88128;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="2128" class="lyric-line" fill="#f0b8a8">I&apos;m the last thing you&apos;d remember<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.88128;0.89635;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="2166" class="lyric-line" fill="#f0b8a8">It&apos;s been a long, lonely December<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.89635;0.91142;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="2204" class="lyric-line" fill="#f0b8a8">I wish I&apos;d known that less is more (I miss you)<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.91142;0.92648;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="2242" class="lyric-line" fill="#f0b8a8">But I was passed out on the floor (wish you well)<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.92648;0.94201;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="2280" class="lyric-line" fill="#f0b8a8">And that&apos;s the last thing I remember (I miss you)<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.94201;0.95708;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="2318" class="lyric-line" fill="#f0b8a8">It&apos;s been a long, lonely December<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#9e6356;#9e6356" keyTimes="0;0.95708;0.97626;1" dur="219s" repeatCount="indefinite"/></text>
+      <text x="36" y="2356" class="lyric-line" fill="#f0b8a8">♪<animate attributeName="fill" calcMode="discrete" values="#f0b8a8;#ffffff;#ffffff" keyTimes="0;0.97626;1" dur="219s" repeatCount="indefinite"/></text>
+        <animateTransform attributeName="transform" type="translate" values="0 195;0 195;0 157;0 157;0 119;0 119;0 81;0 81;0 43;0 43;0 5;0 5;0 -33;0 -33;0 -71;0 -71;0 -109;0 -109;0 -147;0 -147;0 -185;0 -185;0 -223;0 -223;0 -261;0 -261;0 -299;0 -299;0 -337;0 -337;0 -375;0 -375;0 -413;0 -413;0 -451;0 -451;0 -489;0 -489;0 -527;0 -527;0 -565;0 -565;0 -603;0 -603;0 -641;0 -641;0 -679;0 -679;0 -717;0 -717;0 -755;0 -755;0 -793;0 -793;0 -831;0 -831;0 -869;0 -869;0 -907;0 -907;0 -945;0 -945;0 -983;0 -983;0 -1021;0 -1021;0 -1059;0 -1059;0 -1097;0 -1097;0 -1135;0 -1135;0 -1173;0 -1173;0 -1211;0 -1211;0 -1249;0 -1249;0 -1287;0 -1287;0 -1325;0 -1325;0 -1363;0 -1363;0 -1401;0 -1401;0 -1439;0 -1439;0 -1477;0 -1477;0 -1515;0 -1515;0 -1553;0 -1553;0 -1591;0 -1591;0 -1629;0 -1629;0 -1667;0 -1667;0 -1705;0 -1705;0 -1743;0 -1743;0 -1781;0 -1781;0 -1819;0 -1819;0 -1857;0 -1857;0 -1895;0 -1895;0 -1933;0 -1933;0 -1971;0 -1971;0 -2009;0 -2009;0 -2047;0 -2047;0 -2085;0 -2085;0 -2123;0 -2123;0 -2161;0 -2161" keyTimes="0;0.02146;0.02374;0.03607;0.03836;0.05068;0.05297;0.0589;0.06119;0.07215;0.07443;0.07991;0.08219;0.09041;0.09269;0.10411;0.10639;0.12283;0.12511;0.13881;0.1411;0.15342;0.15571;0.16941;0.17169;0.18493;0.18721;0.2;0.20228;0.21461;0.21689;0.22877;0.23105;0.24201;0.24429;0.25753;0.25982;0.27306;0.27534;0.28813;0.29041;0.30365;0.30594;0.31872;0.321;0.33379;0.33607;0.34886;0.35114;0.36393;0.36621;0.37489;0.37717;0.38356;0.38584;0.39863;0.40091;0.41689;0.41918;0.43105;0.43333;0.44749;0.44977;0.46073;0.46301;0.47489;0.47717;0.48995;0.49224;0.51918;0.52146;0.53105;0.53333;0.54658;0.54886;0.56164;0.56393;0.57717;0.57945;0.59224;0.59452;0.60731;0.60959;0.62237;0.62466;0.63744;0.63973;0.65251;0.65479;0.66986;0.67215;0.72466;0.72694;0.73288;0.73516;0.7411;0.74338;0.75662;0.7589;0.78676;0.78904;0.79452;0.7968;0.80228;0.80457;0.81781;0.82009;0.84795;0.85023;0.86347;0.86575;0.879;0.88128;0.89406;0.89635;0.90913;0.91142;0.9242;0.92648;0.93973;0.94201;0.95479;0.95708;0.97397;0.97626;1" dur="219s" repeatCount="indefinite"/>
+      </g>
+    </g>
+    <rect x="342" y="58" width="530" height="58" fill="url(#lyricsFadeTopDec)"/>
+    <rect x="342" y="430" width="530" height="58" fill="url(#lyricsFadeBotDec)"/>
+  </g>
+
+  <rect x="12" y="12" width="876" height="496" rx="20" fill="none" stroke="url(#rgbDesktopDec)" stroke-width="1.8" opacity="0.95"/>
+  <rect x="12" y="12" width="876" height="496" rx="20" fill="none" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round" opacity="0.5" pathLength="1000" stroke-dasharray="85 915" filter="url(#neonInnerDec)">
+    <animate attributeName="stroke-dashoffset" from="0" to="-1000" dur="4s" repeatCount="indefinite"/>
+  </rect>
+</svg>

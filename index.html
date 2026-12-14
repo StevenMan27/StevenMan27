@@ -61,7 +61,7 @@
       position: absolute;
       inset: 2px;
       border-radius: 20px;
-      background: conic-gradient(from var(--angle, 0deg), #1DB954, #00E5FF, #6366F1, #FF00AA, #FF0055, #FFAA00, #1DB954);
+      background: var(--desk-glow, conic-gradient(from var(--angle, 0deg), #FFAA00, #FF0055, #EF4444, #1DB954, #00E5FF, #FACC15, #FFAA00));
       animation: spinRgb 4s linear infinite;
       z-index: 0;
     }
@@ -91,7 +91,7 @@
     /* Left Panel: Player */
     .sp-left {
       border-radius: 14px;
-      background: linear-gradient(180deg, #1e2d4d 0%, #141e33 52%, #0d1117 100%);
+      background: var(--sp-left-bg, linear-gradient(180deg, #4d1b15 0%, #2c100d 52%, #0d1117 100%));
       padding: 18px 20px;
       display: flex;
       flex-direction: column;
@@ -102,7 +102,7 @@
       justify-content: space-between;
       font-size: 11.5px;
       font-weight: 700;
-      color: #e2e8f0;
+      color: var(--sp-top-title, #f8e5df);
       margin-bottom: 14px;
     }
     .sp-cover {
@@ -112,8 +112,13 @@
       overflow: hidden;
       display: flex;
       position: relative;
-      box-shadow: 0 10px 22px rgba(0,0,0,0.55);
+      box-shadow: 0 10px 22px rgba(0,0,0,0.58);
       margin-bottom: 18px;
+    }
+    .sp-cover svg {
+      width: 100%;
+      height: 100%;
+      display: block;
     }
     .sp-cover-left {
       width: 50%;
@@ -163,7 +168,7 @@
       margin-bottom: 12px;
     }
     .sp-title { font-size: 18px; font-weight: 800; color: #ffffff; }
-    .sp-artist { font-size: 12.5px; color: #94a3b8; margin-top: 2px; }
+    .sp-artist { font-size: 12.5px; color: var(--sp-muted, #d4a296); margin-top: 2px; }
     .sp-check {
       width: 22px;
       height: 22px;
@@ -207,7 +212,7 @@
       justify-content: space-between;
       font-size: 10.5px;
       font-weight: 600;
-      color: #94a3b8;
+      color: var(--sp-muted, #d4a296);
       margin-top: 6px;
       margin-bottom: 12px;
     }
@@ -275,7 +280,7 @@
     /* Right Panel: Spotify Desktop Scrolling Lyrics */
     .sp-right {
       border-radius: 14px;
-      background: linear-gradient(180deg, #223769 0%, #192a52 100%);
+      background: var(--sp-right-bg, linear-gradient(180deg, #612118 0%, #3c140f 100%));
       padding: 18px 26px;
       display: flex;
       flex-direction: column;
@@ -298,7 +303,7 @@
       font-size: 10.5px;
       font-weight: 700;
       letter-spacing: 1.6px;
-      color: #9db4e0;
+      color: var(--sp-lyric-upcoming, #f0b8a8);
     }
     .lyrics-dot {
       width: 7px;
@@ -326,9 +331,9 @@
       height: 38px;
       display: flex;
       align-items: center;
-      font-size: 19px;
+      font-size: 17px;
       font-weight: 800;
-      color: #9db4e0;
+      color: var(--sp-lyric-upcoming, #f0b8a8);
       cursor: pointer;
       transition: color 0.25s ease, transform 0.25s ease, opacity 0.25s ease;
       white-space: nowrap;
@@ -339,7 +344,7 @@
       color: #ffffff;
     }
     .lyric-item.past {
-      color: #5d76a8;
+      color: var(--sp-lyric-past, #9e6356);
     }
     .lyric-item.active {
       color: #ffffff;
@@ -377,27 +382,16 @@
         <div class="sp-left">
           <div class="sp-top">
             <span>⌄</span>
-            <span>Shape of my heart holic</span>
+            <span id="topTitle">Neck Deep — December</span>
             <span>•••</span>
           </div>
 
-          <div class="sp-cover">
-            <div class="sp-cover-left">
-              <div class="sp-vert">
-                <span>B</span><span>A</span><span>C</span><span>K</span><span>S</span><span>T</span><span>R</span><span>E</span><span>E</span><span>T</span>
-                <span style="margin-top:6px;">B</span><span>O</span><span>Y</span><span>S</span>
-              </div>
-            </div>
-            <div class="sp-cover-right"></div>
-            <div class="sp-cover-title">
-              <span class="sp-black">BLACK</span><span class="sp-amp">&amp;</span><span class="sp-blue">BLUE</span>
-            </div>
-          </div>
+          <div id="coverContainer" class="sp-cover"></div>
 
           <div class="sp-meta-row">
             <div>
-              <div class="sp-title">Shape of My Heart</div>
-              <div class="sp-artist">Backstreet Boys</div>
+              <div id="songTitle" class="sp-title">December</div>
+              <div id="songArtist" class="sp-artist">Neck Deep</div>
             </div>
             <div class="sp-check">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#0d1117" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
@@ -409,11 +403,11 @@
           </div>
           <div class="sp-times">
             <span id="elapsedTime">0:00</span>
-            <span id="remainingTime">-3:49</span>
+            <span id="remainingTime">-3:39</span>
           </div>
 
           <div class="sp-controls">
-            <button id="chorusBtn" class="sp-icon-btn" title="Jump to Chorus (1:12)">
+            <button id="chorusBtn" class="sp-icon-btn" title="Jump to Chorus">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
             </button>
             <button id="prevBtn" class="sp-icon-btn" title="Restart">
@@ -472,60 +466,259 @@
     <img class="full-svg" src="./footer-wave.svg" alt="Thanks For Visiting - Christian Steven Manurung" />
   </div>
 
-  <audio id="localAudio" src="./BSB_ShapeOfMyHeart.mp3" preload="auto" loop></audio>
+  <audio id="localAudio" src="./AudioTranscriberAI_Neck%20Deep%20-%20December.mp3" preload="auto" loop></audio>
 
   <script>
-    const LYRICS = [
-      [0, "♪"],
-      [5.0, "Mm-mm"],
-      [8.0, "Yeah, yeah"],
-      [12.2, "Baby, please try to forgive me"],
-      [19.2, "Stay here, don't put out the glow"],
-      [29.2, "Hold me now, don't bother"],
-      [33.5, "If every minute it makes me weaker"],
-      [38.0, "You can save me"],
-      [41.4, "From the man that I've become"],
-      [46.2, "Oh, yeah"],
-      [48.2, "Looking back on the things I've done"],
-      [53.0, "I was trying to be someone"],
-      [57.8, "I played my part"],
-      [60.2, "Kept you in the dark"],
-      [63.5, "Now let me show you the shape of my heart"],
-      [72.0, "Sadness is beautiful"],
-      [77.0, "Loneliness is tragical"],
-      [81.3, "So help me, I can't win this war"],
-      [89.0, "Oh, no"],
-      [92.0, "Touch me now, don't bother"],
-      [96.2, "If every second it makes me weaker"],
-      [100.4, "You can save me"],
-      [104.0, "From the man I've become"],
-      [110.5, "Looking back on the things I've done"],
-      [115.4, "I was trying to be someone"],
-      [120.0, "I played my part"],
-      [122.9, "Kept you in the dark"],
-      [125.8, "Now let me show you the shape of my heart"],
-      [132.5, "I'm here with my confession"],
-      [137.0, "Got nothing to hide no more"],
-      [141.3, "I don't know where to start"],
-      [146.1, "But to show you the shape of my heart"],
-      [157.2, "I'm looking back on things I've done"],
-      [162.3, "I never wanna play the same old part"],
-      [167.8, "Or keep you in the dark"],
-      [172.0, "Now let me show you the shape of my heart"],
-      [176.9, "Looking back on the things I've done"],
-      [180.7, "I was trying to be someone"],
-      [185.0, "I played my part"],
-      [187.8, "Kept you in the dark"],
-      [191.0, "Now let me show you the shape of my heart"],
-      [196.8, "Looking back on the things I've done"],
-      [200.4, "I was trying to be someone"],
-      [204.9, "I played my part"],
-      [207.8, "Kept you in the dark"],
-      [211.0, "Now let me show you the shape of my heart"],
-      [216.8, "Show you the shape of my heart"]
-    ];
+    // =========================================================================
+    // GANTI LAGU AKTIF DI SINI:
+    // "december"        -> Neck Deep - December (Life's Not Out to Get You)
+    // "shapeOfMyHeart"  -> Backstreet Boys - Shape of My Heart (tetap disimpan!)
+    // =========================================================================
+    const ACTIVE_SONG = "december";
+
+    const SONGS = {
+      december: {
+        topTitle: "Neck Deep — December",
+        title: "December",
+        artist: "Neck Deep",
+        audioSrc: "./AudioTranscriberAI_Neck%20Deep%20-%20December.mp3",
+        audioLabel: "AudioTranscriberAI_Neck Deep - December.mp3",
+        duration: 219,
+        chorusTime: 53.5,
+        nextChorusTime: 186.2,
+        theme: {
+          "--desk-glow": "conic-gradient(from var(--angle, 0deg), #FFAA00, #FF0055, #EF4444, #1DB954, #00E5FF, #FACC15, #FFAA00)",
+          "--sp-left-bg": "linear-gradient(180deg, #4d1b15 0%, #2c100d 52%, #0d1117 100%)",
+          "--sp-right-bg": "linear-gradient(180deg, #612118 0%, #3c140f 100%)",
+          "--sp-top-title": "#f8e5df",
+          "--sp-muted": "#d4a296",
+          "--sp-lyric-upcoming": "#f0b8a8",
+          "--sp-lyric-past": "#9e6356"
+        },
+        coverHtml: `
+          <svg viewBox="44 54 236 236" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="htmlLnotgySky" cx="50%" cy="44%" r="65%">
+                <stop offset="0%" stop-color="#fde047"/>
+                <stop offset="58%" stop-color="#f59e0b"/>
+                <stop offset="100%" stop-color="#d97706"/>
+              </radialGradient>
+              <linearGradient id="htmlLnotgyFlame" x1="0%" y1="100%" x2="0%" y2="0%">
+                <stop offset="0%" stop-color="#b91c1c"/>
+                <stop offset="55%" stop-color="#ef4444"/>
+                <stop offset="100%" stop-color="#f97316"/>
+              </linearGradient>
+              <linearGradient id="htmlLnotgyHill" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#1e3a8a"/>
+                <stop offset="100%" stop-color="#0f172a"/>
+              </linearGradient>
+            </defs>
+            <rect x="44" y="54" width="236" height="236" fill="url(#htmlLnotgySky)"/>
+            <g fill="#fef08a" opacity="0.38">
+              <polygon points="162,162 44,78 44,104"/>
+              <polygon points="162,162 84,54 114,54"/>
+              <polygon points="162,162 150,54 174,54"/>
+              <polygon points="162,162 210,54 240,54"/>
+              <polygon points="162,162 280,78 280,104"/>
+              <polygon points="162,162 44,145 44,168"/>
+              <polygon points="162,162 280,145 280,168"/>
+            </g>
+            <path d="M44,116 Q66,102 86,112 Q100,100 118,114 L44,122 Z" fill="#1e3a8a" stroke="#09090b" stroke-width="2"/>
+            <path d="M280,118 Q258,104 240,114 Q224,102 206,116 L280,124 Z" fill="#1e3a8a" stroke="#09090b" stroke-width="2"/>
+            <path d="M72,226 Q62,168 96,138 Q92,164 112,150 Q114,112 146,96 Q142,130 162,118 Q182,130 178,96 Q210,112 212,150 Q232,164 228,138 Q262,168 252,226 Z" fill="url(#htmlLnotgyFlame)" stroke="#09090b" stroke-width="2.6" stroke-linejoin="round"/>
+            <path d="M98,224 Q96,184 124,162 Q128,180 146,144 Q162,166 178,144 Q196,180 200,162 Q228,184 226,224 Z" fill="#fbbf24" stroke="#09090b" stroke-width="2.2" stroke-linejoin="round"/>
+            <path d="M44,218 Q100,188 162,208 Q224,188 280,218 L280,290 L44,290 Z" fill="url(#htmlLnotgyHill)" stroke="#09090b" stroke-width="2.6"/>
+            <g stroke="#09090b" stroke-width="2.4" stroke-linejoin="round">
+              <rect x="190" y="142" width="12" height="24" fill="#991b1b"/>
+              <rect x="116" y="172" width="92" height="62" fill="#fef3c7"/>
+              <polygon points="106,174 162,132 218,174" fill="#dc2626"/>
+              <rect x="125" y="186" width="17" height="19" rx="2" fill="#facc15"/>
+              <line x1="133.5" y1="186" x2="133.5" y2="205" stroke-width="1.6"/>
+              <line x1="125" y1="195.5" x2="142" y2="195.5" stroke-width="1.6"/>
+              <rect x="182" y="186" width="17" height="19" rx="2" fill="#facc15"/>
+              <line x1="190.5" y1="186" x2="190.5" y2="205" stroke-width="1.6"/>
+              <line x1="182" y1="195.5" x2="199" y2="195.5" stroke-width="1.6"/>
+              <path d="M150,234 V196 A12,12 0 0,1 174,196 V234 Z" fill="#be123c"/>
+              <circle cx="168" cy="215" r="2.2" fill="#fde047" stroke-width="1"/>
+              <ellipse cx="162" cy="156" rx="11" ry="6" fill="#ffffff"/>
+              <circle cx="162" cy="156" r="3.4" fill="#1e3a8a"/>
+              <circle cx="162" cy="156" r="1.4" fill="#09090b"/>
+            </g>
+            <g fill="#ffffff" stroke="#09090b" stroke-width="1.2">
+              <polygon points="74,158 76.5,163.5 82,166 76.5,168.5 74,174 71.5,168.5 66,166 71.5,163.5"/>
+              <polygon points="250,158 252.5,163.5 258,166 252.5,168.5 250,174 247.5,168.5 242,166 247.5,163.5"/>
+              <circle cx="62" cy="196" r="3" fill="#facc15"/>
+              <circle cx="262" cy="196" r="3" fill="#facc15"/>
+            </g>
+            <text x="162" y="90" text-anchor="middle" font-family="'Arial Black', 'Impact', sans-serif" font-weight="900" font-size="27" letter-spacing="1.5" fill="#dc2626" stroke="#09090b" stroke-width="2.2" paint-order="stroke">NECK DEEP</text>
+            <rect x="44" y="252" width="236" height="38" fill="#09090b"/>
+            <line x1="44" y1="252" x2="280" y2="252" stroke="#facc15" stroke-width="2.2"/>
+            <text x="162" y="275" text-anchor="middle" font-family="'Arial Black', 'Segoe UI', sans-serif" font-weight="900" font-size="10.5" letter-spacing="1.4" fill="#fef08a">LIFE'S NOT OUT TO GET YOU</text>
+          </svg>
+        `,
+        lyrics: [
+          [0.0, "♪"],
+          [5.2, "Stumbled 'round the block a thousand times"],
+          [8.4, "You missed every call that I had tried"],
+          [11.6, "So now I'm giving up"],
+          [13.4, "A heartbreak in mid December"],
+          [16.3, "You don't give a fuck"],
+          [18.0, "You'd never remember me"],
+          [20.3, "While you're pulling on his jeans"],
+          [23.3, "Getting lost in the big city"],
+          [27.4, "I was looking out our window"],
+          [30.9, "Watching all the cars go"],
+          [34.1, "Wondering if I'll see Chicago"],
+          [37.6, "Or a sunset on the west coast"],
+          [41.0, "Or will I die in the cold?"],
+          [44.3, "Feeling blue and alone"],
+          [47.5, "I wonder if you'll ever hear this song"],
+          [50.6, "On your stereo"],
+          [53.5, "I hope you get your ballroom floor"],
+          [56.9, "Your perfect house with rose red doors"],
+          [60.3, "I'm the last thing you'd remember"],
+          [63.6, "It's been a long, lonely December"],
+          [67.0, "I wish I'd known that less is more"],
+          [70.3, "But I was passed out on the floor"],
+          [73.6, "And that's the last thing I remember"],
+          [76.9, "It's been a long, lonely December"],
+          [80.2, "Cast me aside to show yourself"],
+          [82.6, "In a better light"],
+          [84.5, "I came out grieving, barely breathing"],
+          [87.8, "And you came out alright"],
+          [91.8, "But I'm sure you'll take his hand"],
+          [94.9, "I hope he's better than I ever could have been"],
+          [98.5, "My mistakes were not intentions"],
+          [101.4, "This is a list of my confessions"],
+          [104.5, "I couldn't say"],
+          [107.8, "♪"],
+          [114.2, "Pain is never permanent"],
+          [116.8, "But tonight it's killing me"],
+          [120.2, "I hope you get your ballroom floor"],
+          [123.5, "Your perfect house with rose red doors"],
+          [126.9, "I'm the last thing you'd remember"],
+          [130.2, "It's been a long, lonely December"],
+          [133.5, "I wish I'd known that less is more"],
+          [136.8, "But I was passed out on the floor"],
+          [140.1, "And that's the last thing I remember"],
+          [143.4, "It's been a long, lonely December"],
+          [147.2, "♪"],
+          [159.2, "I miss your face"],
+          [161.0, "You're in my head"],
+          [162.8, "There's so many things that I should have said"],
+          [166.2, "A year of suffering, a lesson learned"],
+          [172.8, "I miss your face (miss your face)"],
+          [174.5, "You're in my head"],
+          [176.2, "There's so many things that I should have said"],
+          [179.6, "A year of suffering, a lesson learned"],
+          [186.2, "I hope you get your ballroom floor"],
+          [189.6, "Your perfect house with rose red doors"],
+          [193.0, "I'm the last thing you'd remember"],
+          [196.3, "It's been a long, lonely December"],
+          [199.6, "I wish I'd known that less is more (I miss you)"],
+          [202.9, "But I was passed out on the floor (wish you well)"],
+          [206.3, "And that's the last thing I remember (I miss you)"],
+          [209.6, "It's been a long, lonely December"],
+          [213.8, "♪"]
+        ]
+      },
+
+      shapeOfMyHeart: {
+        topTitle: "Shape of my heart holic",
+        title: "Shape of My Heart",
+        artist: "Backstreet Boys",
+        audioSrc: "./BSB_ShapeOfMyHeart.mp3",
+        audioLabel: "BSB_ShapeOfMyHeart.mp3",
+        duration: 229,
+        chorusTime: 72,
+        nextChorusTime: 157,
+        theme: {
+          "--desk-glow": "conic-gradient(from var(--angle, 0deg), #1DB954, #00E5FF, #6366F1, #FF00AA, #FF0055, #FFAA00, #1DB954)",
+          "--sp-left-bg": "linear-gradient(180deg, #1e2d4d 0%, #141e33 52%, #0d1117 100%)",
+          "--sp-right-bg": "linear-gradient(180deg, #223769 0%, #192a52 100%)",
+          "--sp-top-title": "#e2e8f0",
+          "--sp-muted": "#94a3b8",
+          "--sp-lyric-upcoming": "#9db4e0",
+          "--sp-lyric-past": "#5d76a8"
+        },
+        coverHtml: `
+          <div class="sp-cover-left">
+            <div class="sp-vert">
+              <span>B</span><span>A</span><span>C</span><span>K</span><span>S</span><span>T</span><span>R</span><span>E</span><span>E</span><span>T</span>
+              <span style="margin-top:6px;">B</span><span>O</span><span>Y</span><span>S</span>
+            </div>
+          </div>
+          <div class="sp-cover-right"></div>
+          <div class="sp-cover-title">
+            <span class="sp-black">BLACK</span><span class="sp-amp">&amp;</span><span class="sp-blue">BLUE</span>
+          </div>
+        `,
+        lyrics: [
+          [0, "♪"],
+          [5.0, "Mm-mm"],
+          [8.0, "Yeah, yeah"],
+          [12.2, "Baby, please try to forgive me"],
+          [19.2, "Stay here, don't put out the glow"],
+          [29.2, "Hold me now, don't bother"],
+          [33.5, "If every minute it makes me weaker"],
+          [38.0, "You can save me"],
+          [41.4, "From the man that I've become"],
+          [46.2, "Oh, yeah"],
+          [48.2, "Looking back on the things I've done"],
+          [53.0, "I was trying to be someone"],
+          [57.8, "I played my part"],
+          [60.2, "Kept you in the dark"],
+          [63.5, "Now let me show you the shape of my heart"],
+          [72.0, "Sadness is beautiful"],
+          [77.0, "Loneliness is tragical"],
+          [81.3, "So help me, I can't win this war"],
+          [89.0, "Oh, no"],
+          [92.0, "Touch me now, don't bother"],
+          [96.2, "If every second it makes me weaker"],
+          [100.4, "You can save me"],
+          [104.0, "From the man I've become"],
+          [110.5, "Looking back on the things I've done"],
+          [115.4, "I was trying to be someone"],
+          [120.0, "I played my part"],
+          [122.9, "Kept you in the dark"],
+          [125.8, "Now let me show you the shape of my heart"],
+          [132.5, "I'm here with my confession"],
+          [137.0, "Got nothing to hide no more"],
+          [141.3, "I don't know where to start"],
+          [146.1, "But to show you the shape of my heart"],
+          [157.2, "I'm looking back on things I've done"],
+          [162.3, "I never wanna play the same old part"],
+          [167.8, "Or keep you in the dark"],
+          [172.0, "Now let me show you the shape of my heart"],
+          [176.9, "Looking back on the things I've done"],
+          [180.7, "I was trying to be someone"],
+          [185.0, "I played my part"],
+          [187.8, "Kept you in the dark"],
+          [191.0, "Now let me show you the shape of my heart"],
+          [196.8, "Looking back on the things I've done"],
+          [200.4, "I was trying to be someone"],
+          [204.9, "I played my part"],
+          [207.8, "Kept you in the dark"],
+          [211.0, "Now let me show you the shape of my heart"],
+          [216.8, "Show you the shape of my heart"]
+        ]
+      }
+    };
+
+    const currentSong = SONGS[ACTIVE_SONG] || SONGS.december;
+    const LYRICS = currentSong.lyrics;
+
+    // Apply active song theme & metadata
+    const playerRoot = document.getElementById("player");
+    Object.entries(currentSong.theme).forEach(([k, v]) => playerRoot.style.setProperty(k, v));
+    document.getElementById("topTitle").textContent = currentSong.topTitle;
+    document.getElementById("songTitle").textContent = currentSong.title;
+    document.getElementById("songArtist").textContent = currentSong.artist;
+    document.getElementById("coverContainer").innerHTML = currentSong.coverHtml;
 
     const audio = document.getElementById("localAudio");
+    audio.src = currentSong.audioSrc;
+
     const playPauseBtn = document.getElementById("playPauseBtn");
     const playIcon = document.getElementById("playIcon");
     const pauseIcon = document.getElementById("pauseIcon");
@@ -542,7 +735,7 @@
     const lyricsTrack = document.getElementById("lyricsTrack");
 
     // Populate lyric rows
-    const lyricEls = LYRICS.map(([time, text], idx) => {
+    const lyricEls = LYRICS.map(([time, text]) => {
       const div = document.createElement("div");
       div.className = "lyric-item";
       div.textContent = text;
@@ -564,11 +757,13 @@
       return m + ":" + (s < 10 ? "0" : "") + s;
     }
 
+    remainingTime.textContent = "-" + formatTime(currentSong.duration);
+
     function updatePlayUI(playing) {
       playIcon.style.display = playing ? "none" : "block";
       pauseIcon.style.display = playing ? "block" : "none";
       statusText.textContent = playing
-        ? "NOW PLAYING · BSB_ShapeOfMyHeart.mp3 🎵"
+        ? `NOW PLAYING · ${currentSong.title} — ${currentSong.artist} 🎵`
         : "PAUSED · KLIK PLAY ▶ UNTUK MEMUTAR AUDIO";
     }
 
@@ -587,7 +782,7 @@
 
     function syncAll() {
       const cur = audio.currentTime || 0;
-      const dur = audio.duration || 229;
+      const dur = audio.duration || currentSong.duration;
       const pct = dur > 0 ? Math.min(100, (cur / dur) * 100) : 0;
       progressFill.style.width = pct.toFixed(2) + "%";
       elapsedTime.textContent = formatTime(cur);
@@ -620,17 +815,17 @@
     });
 
     chorusBtn.addEventListener("click", () => {
-      audio.currentTime = 72;
+      audio.currentTime = currentSong.chorusTime;
       audio.play().catch(() => {});
     });
 
     nextBtn.addEventListener("click", () => {
-      audio.currentTime = 157;
+      audio.currentTime = currentSong.nextChorusTime;
       audio.play().catch(() => {});
     });
 
     progressBar.addEventListener("click", (e) => {
-      const dur = audio.duration || 229;
+      const dur = audio.duration || currentSong.duration;
       const rect = progressBar.getBoundingClientRect();
       const ratio = Math.min(1, Math.max(0, (e.clientX - rect.left) / rect.width));
       audio.currentTime = ratio * dur;
