@@ -33,7 +33,7 @@
 <br/>
 <img width="100%" src="./December/header.svg" alt="Connect Header" />
 <br/>
-<a href="https://www.linkedin.com/in/your-username"><img src="./December/linkedin.svg" height="78" alt="LinkedIn" /></a>&nbsp;
+<a href="https://www.linkedin.com/in/christian-steven-manurung-b19a84386/"><img src="./December/linkedin.svg" height="78" alt="LinkedIn" /></a>&nbsp;
 <a href="https://t.me/your-username"><img src="./December/telegram.svg" height="78" alt="Telegram" /></a>&nbsp;
 <a href="https://x.com/your-username"><img src="./December/x.svg" height="78" alt="X / Twitter" /></a>
 <br/>
