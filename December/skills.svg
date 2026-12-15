@@ -243,7 +243,7 @@
   </g>
 
   <polygon points="450,36 453,43 460,44 454,49 456,56 450,52 444,56 446,49 440,44 447,43" fill="#D4AF37" filter="url(#xGlowS)"/>
-  <text x="450" y="84" text-anchor="middle" class="xs-title" filter="url(#xGlowS)">ARSENAL</text>
+  <text x="450" y="84" text-anchor="middle" class="xs-title" filter="url(#xGlowS)">TECH STACK</text>
   <rect x="360" y="96" width="180" height="4.5" rx="2.2" fill="url(#candyPatSkills)" filter="url(#xGlowS)"/>
 
   <!-- Row 1: Crimson Berry Red -->

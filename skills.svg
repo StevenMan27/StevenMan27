@@ -119,10 +119,10 @@
 <path class="corner" d="M30 542 L30 570 L58 570"/>
 <path class="corner" d="M870 542 L870 570 L842 570"/>
 
-<text x="450" y="64" text-anchor="middle" class="title" filter="url(#glow)">ARSENAL</text>
+<text x="450" y="64" text-anchor="middle" class="title" filter="url(#glow)">TECH STACK</text>
 <rect class="glowbar" x="370" y="78" width="160" height="2" rx="1" fill="url(#rgbBorderSkills)" filter="url(#glow)"/>
-<text x="448" y="64" text-anchor="middle" class="title" fill="#00E5FF" style="animation: glitch 6.5s infinite; opacity:0;">ARSENAL</text>
-<text x="452" y="64" text-anchor="middle" class="title" fill="#FF0055" style="animation: glitch 6.5s infinite .12s; opacity:0;">ARSENAL</text>
+<text x="448" y="64" text-anchor="middle" class="title" fill="#00E5FF" style="animation: glitch 6.5s infinite; opacity:0;">TECH STACK</text>
+<text x="452" y="64" text-anchor="middle" class="title" fill="#FF0055" style="animation: glitch 6.5s infinite .12s; opacity:0;">TECH STACK</text>
 
 <!-- Row 1: Frontend Development -->
 <text x="450" y="148" text-anchor="middle" class="cat" fill="#93c5fd" filter="url(#glow)">FRONTEND DEVELOPMENT</text>
