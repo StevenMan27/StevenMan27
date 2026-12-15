@@ -1,0 +1,81 @@
+name: Seasonal Profile Theme (December Auto-Switch)
+
+on:
+  schedule:
+    # 00:00 WIB (UTC+7) pada 1 Desember & 1 Januari = 17:00 UTC sehari sebelumnya (30 Nov & 31 Des)
+    - cron: "0 17 30 11 *"
+    - cron: "0 17 31 12 *"
+    # Cek harian pukul 00:05 WIB (17:05 UTC) sebagai pengaman jika cron utama tertunda
+    - cron: "5 17 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-theme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Switch README.md theme by WIB month (December vs Jan-Nov)
+        run: |
+          python3 - << 'EOF'
+          import datetime
+          import re
+          from pathlib import Path
+
+          wib = datetime.timezone(datetime.timedelta(hours=7))
+          now_wib = datetime.datetime.now(wib)
+          is_december = (now_wib.month == 12)
+
+          readme_path = Path("README.md")
+          content = readme_path.read_text(encoding="utf-8")
+
+          if is_december:
+              # First normalize any ./December/ prefixes so replacement is idempotent
+              content = content.replace("./December/", "./")
+              content = content.replace('src="./music-player.svg"', 'src="./music-player-december.svg"')
+              content = content.replace('alt="Play Shape Of My Heart - Backstreet Boys"', 'alt="Play December - Neck Deep"')
+              # Only update active <img> tags (not inside HTML comments)
+              def to_dec(m):
+                  return f'src="./December/{m.group(1)}.svg"'
+              lines = []
+              for line in content.splitlines(keepends=True):
+                  if line.lstrip().startswith("<!--"):
+                      lines.append(line)
+                  else:
+                      lines.append(re.sub(r'src="\./([a-zA-Z0-9_-]+)\.svg"', to_dec, line))
+              updated = "".join(lines)
+          else:
+              lines = []
+              for line in content.splitlines(keepends=True):
+                  if line.lstrip().startswith("<!--"):
+                      lines.append(line)
+                  else:
+                      l = line.replace('src="./December/music-player-december.svg"', 'src="./music-player.svg"')
+                      l = l.replace('src="./music-player-december.svg"', 'src="./music-player.svg"')
+                      l = l.replace('alt="Play December - Neck Deep"', 'alt="Play Shape Of My Heart - Backstreet Boys"')
+                      l = re.sub(r'src="\./December/([a-zA-Z0-9_-]+)\.svg"', r'src="./\1.svg"', l)
+                      lines.append(l)
+              updated = "".join(lines)
+
+          if updated != readme_path.read_text(encoding="utf-8"):
+              readme_path.write_text(updated, encoding="utf-8")
+              print(f"Updated README.md for {'December' if is_december else 'Default (Jan-Nov)'} ({now_wib.isoformat()})")
+          else:
+              print(f"No changes needed ({now_wib.isoformat()})")
+          EOF
+
+      - name: Commit and push if README.md changed
+        run: |
+          if git diff --quiet README.md; then
+            echo "README.md already up to date."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "chore: auto-switch seasonal profile theme"
+            git push
+          fi
